@@ -133,10 +133,72 @@ Through these five days of internship, I gained practical knowledge of:
 
 ---
 
-Current Internship Status
+Day 6 – Project Review Meeting & Demonstration
+Participated in a project review meeting with Dr. Sabitha Shanmugapriya, Founder and Chairman of Arivu Nest Research and Development Center, Kovilpatti.
+Discussed the work completed during the initial internship days.
+Presented and explained the previously developed project modules.
+Shared recorded demo videos and explained the implementation and working flow.
+Received feedback and discussed the project development experience directly with the Founder and Chairman.
 
-Day 1 to Day 5 – Completed Successfully.
+Day 7 – Opportunity to Work on the Official Arivu Nest Website
+Received an opportunity to contribute to the official Arivu Nest website development.
+Was provided access to the original website source code.
+Explored and understood the existing website structure and codebase.
+Received three specific feature development tasks.
+Explored the assigned React.js components and identified the required changes.
+Created an individual GitHub feature branch to work on the assigned tasks.
 
-Project: Student & Certificate Module – Completed and Deployed.
+Day 8 – Official Website Feature Implementation
 
-I look forward to learning more and gaining additional practical experience during the remaining days of my internship.
+Successfully completed the three assigned feature tasks as part of the Arivu Nest website development.
+
+Task 4 – Daily Session Assignments (DailyAssignments.js)
+
+Developed a daily assignment submission interface.
+Added support for text answers and Google Drive/GitHub links.
+Implemented URL validation.
+Added submission status and submission history.
+Used React.js, JavaScript, and localStorage for the frontend demonstration.
+
+Task 5 – Final Exam & Automatic Grading (FinalExam.js)
+
+Developed an MCQ-based final examination interface.
+Added multiple-choice questions and answer selection.
+Implemented automatic score calculation.
+Added a 70% pass mark to determine the exam result.
+Displayed pass/fail status and saved exam results using localStorage.
+
+Task 6 – Graded Certificate Issue (Certificates.js)
+
+Implemented certificate generation based on final examination results.
+Displayed certificate details, including course name, score, level, certificate ID, and issue date.
+Added certificate download functionality using the browser's print-to-PDF feature.
+Updated the certificate eligibility information based on the 70% exam pass mark.
+
+GitHub Contribution:
+
+Implemented all three assigned feature tasks in the individual feature branch.
+Tested the implemented functionalities locally.
+Successfully completed the production build without errors.
+Committed and pushed the changes to GitHub.
+Created a Pull Request for team review.
+
+Day 9 – Research Paper Exploration & Review Meeting
+Started exploring research paper ideas related to Artificial Intelligence and Machine Learning.
+Searched for relevant research topics and potential research inputs.
+Explored possible directions for further research and development.
+Participated in a research discussion meeting with Dr. Sabitha Shanmugapriya, Founder and Chairman of Arivu Nest Research and Development Center.
+Discussed research paper ideas and possible research directions.
+Reviewed the progress and experiences from previous internship activities, including project development and demonstrations.
+Discussed the next steps in the research-oriented internship journey.
+
+Day 10 – Research Paper Discussion, Similarity Analysis & Technical Review
+Participated in a research-focused review meeting with Dr. Sabitha Shanmugapriya, Founder and Chairman of Arivu Nest Research and Development Center, along with Mr. Mohammed Irfan.
+Discussed the proposed research paper title and its scope.
+Received guidance on identifying relevant research questions and raising technical questions related to the proposed topic.
+Discussed possible challenges and issues that may arise during research paper development.
+Learned how to evaluate a research paper by comparing it with existing research publications.
+Received guidance on using Gemini's research-related features for exploring and analysing research papers.
+Explored research paper comparison to understand similarity percentages and identify overlapping content.
+Discussed the importance of originality, research gaps, and avoiding excessive similarity while preparing a research manuscript.
+Gained a better understanding of research paper evaluation and identifying a unique research contribution.
